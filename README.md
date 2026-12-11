@@ -1,15 +1,15 @@
-# Free eCommerce Template for Next.js - NextMerce
+# Free eCommerce Template for Next.js - Nexum-Store
 
-The free Next.js eCommerce template is a lite version of the NextMerce Next.js eCommerce boilerplate, designed to streamline the launch and management of your online store.
+The free Next.js eCommerce template is a lite version of the Nexum-Store Next.js eCommerce boilerplate, designed to streamline the launch and management of your online store.
 
-![NextMerce](https://github.com/user-attachments/assets/57155689-a756-4222-8af7-134e556acae2)
+![Nexum-Store](https://github.com/user-attachments/assets/57155689-a756-4222-8af7-134e556acae2)
 
 
-While NextMerce Pro features advanced functionalities, seamless integration, and customizable options, providing all the essential tools needed to build and expand your business, the lite version offers a basic Next.js template specifically crafted for eCommerce websites. Both versions ensure superior performance and flexibility, all powered by Next.js.
+While Nexum-Store Pro features advanced functionalities, seamless integration, and customizable options, providing all the essential tools needed to build and expand your business, the lite version offers a basic Next.js template specifically crafted for eCommerce websites. Both versions ensure superior performance and flexibility, all powered by Next.js.
 
-### NextMerce Free VS NextMerce Pro
+### Nexum-Store Free VS Nexum-Store Pro
 
-| ✨ Features                         | 🎁 NextMerce Free                 | 🔥 NextMerce Pro                        |
+| ✨ Features                         | 🎁 Nexum-Store Free                 | 🔥 Nexum-Store Pro                        |
 |----------------------------------|--------------------------------|--------------------------------------|
 | Next.js Pages                    | Static                         | Dynamic Boilerplate Template         |
 | Components                       | Limited                        | All According to Demo                |
@@ -20,9 +20,9 @@ While NextMerce Pro features advanced functionalities, seamless integration, and
 | Lifetime Free Updates            | Included                       | Included                             |
 
 
-#### [🚀 Live Demo](https://demo.nextmerce.com/)
+#### [🚀 Live Demo](https://demo.nexum-store.com/)
 
-#### [🌐 Visit Website](https://nextmerce.com/)
+#### [🌐 Visit Website](https://nexum-store.com/)
 
 ## Update Logs
 

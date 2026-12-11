@@ -2,8 +2,8 @@ import Contact from "@/components/Contact";
 
 import { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Contact Page | NextCommerce Nextjs E-commerce template",
-  description: "This is Contact Page for NextCommerce Template",
+  title: "Contact Page | Nexum-Store Nextjs E-commerce template",
+  description: "This is Contact Page for Nexum-Store Template",
   // other metadata
 };
 

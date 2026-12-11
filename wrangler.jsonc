@@ -1,0 +1,42 @@
+{
+  // wrangler.jsonc — Nexum-Store Cloudflare Pages configuration
+  // Stage 3 blueprint: D1 + B2 bindings for Next.js on Cloudflare Pages.
+  // Copy secrets to .env (gitignored) or Cloudflare dashboard; never commit real values.
+
+  "$schema": "https://schemas.wrangler.dev/v3/json.json",
+
+  "name": "nexum-store",
+  "compatibility_date": "2026-12-10",
+
+  // Next.js App Router → Cloudflare Pages Functions (Workers runtime)
+  "pages_build_output_dir": ".next",
+
+  // D1 database binding (relational database)
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "nexum-store",
+      "database_id": "cd626434-c064-47b8-a16e-3db2cf90550a"
+    }
+  ],
+
+  // B2 bucket binding (private media storage via server-side API)
+  // NOT an R2 Worker binding — B2 is a separate storage provider.
+  // Credentials are managed via .env and Cloudflare dashboard; never commit real values.
+  "b2_buckets": [
+    {
+      "binding": "B2",
+      "bucket_name": "nexum-store-storage"
+    }
+  ],
+
+  // Observability
+  "observability": {
+    "enabled": true
+  },
+
+  // Deployment
+  "deploy": {
+    "project": "nexum-store"
+  }
+}
